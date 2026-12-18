@@ -1,7 +1,5 @@
 # AI Study Assistant
-
-A beginner-friendly AI-powered Study Assistant built with Python. The application helps students quickly generate structured study notes for any topic.
-
+A Python-based console study assistant that generates structured study notes, topic explanations, interview questions, study tips and quick revision material.
 ## Features
 
 - Generate a simple explanation of any topic.
@@ -16,32 +14,34 @@ A beginner-friendly AI-powered Study Assistant built with Python. The applicatio
 - ChatGPT
 - Google Gemini
 - Microsoft Copilot (Research)
+  
+## Project Structure
 
-## How to Run
+```text
+AI-Study-Assistant/
+├── ai_study_assistant.py
+└── README.md
+```
 
-1. Install Python 3.
-2. Download the repository.
-3. Run:
+
+## Installation and Usage
+
+### Prerequisites
+
+- Python 3.x
+
+### Run the application
+
+1. Download or clone the repository.
+2. Open the project directory in your terminal.
+3. Run the following command:
 
 ```bash
 python ai_study_assistant.py
 ```
 
-## Example
+4. Enter a topic to generate structured study material.
 
-Input:
-
-```
-Machine Learning
-```
-
-Output includes:
-
-- Simple Explanation
-- Key Points
-- Study Tip
-- Interview Questions
-- Revision Notes
 
 ## Technologies Used
 
